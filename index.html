@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Website Refreshes | Kaser Web</title>
+  <meta name="description" content="I help local businesses refresh outdated websites so they look modern, load fast, and work great on phones." />
+  <style>
+    :root{
+      --bg:#0b0f17; --card:#121a2a; --text:#e8eefc; --muted:#a9b6d3;
+      --line:rgba(255,255,255,.12); --accent:#6ee7ff; --accent2:#a78bfa;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: radial-gradient(1200px 600px at 20% 0%, rgba(110,231,255,.18), transparent 60%),
+                  radial-gradient(900px 500px at 90% 10%, rgba(167,139,250,.18), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:1000px; margin:0 auto; padding:28px 18px 70px}
+    header{display:flex; justify-content:space-between; align-items:center; gap:16px; padding:10px 0}
+    .logo{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .dot{width:10px; height:10px; border-radius:50%; background:linear-gradient(135deg,var(--accent),var(--accent2))}
+    nav{display:flex; gap:16px; color:var(--muted); font-weight:600; font-size:14px}
+    nav a:hover{color:var(--text)}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:18px; margin-top:18px}
+    @media (max-width:850px){ .hero{grid-template-columns:1fr} nav{display:none}}
+    .card{
+      border:1px solid var(--line); background:linear-gradient(180deg, rgba(18,26,42,.75), rgba(18,26,42,.55));
+      border-radius:18px; padding:22px;
+      box-shadow: 0 20px 80px rgba(0,0,0,.35);
+      backdrop-filter: blur(10px);
+    }
+    h1{margin:0 0 10px; font-size:42px; line-height:1.05}
+    .sub{color:var(--muted); font-size:16px; line-height:1.55; margin:0 0 16px}
+    .pillrow{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0}
+    .pill{border:1px solid var(--line); color:var(--muted); padding:8px 10px; border-radius:999px; font-size:13px}
+    .btnrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      padding:11px 14px; border-radius:12px; font-weight:750; font-size:14px;
+      border:1px solid var(--line); background:transparent;
+    }
+    .btn.primary{
+      border:none; color:#08101b;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px}
+    @media (max-width:850px){ .grid3{grid-template-columns:1fr} }
+    h2{margin:0 0 10px; font-size:22px}
+    .muted{color:var(--muted); line-height:1.55; margin:0}
+    .list{margin:12px 0 0; padding-left:18px; color:var(--muted); line-height:1.6}
+    .badge{display:inline-block; margin-top:10px; color:var(--muted); font-size:13px}
+    .cta{margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width:850px){ .cta{grid-template-columns:1fr} }
+    footer{margin-top:24px; color:var(--muted); font-size:13px; text-align:center}
+    .mini{font-size:12px; color:var(--muted)}
+    .input{
+      width:100%; padding:11px 12px; border-radius:12px; border:1px solid var(--line);
+      background:rgba(0,0,0,.2); color:var(--text); outline:none;
+    }
+    .note{font-size:12px; color:var(--muted); margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><span class="dot"></span> Kaser Web</div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Modern website refreshes for local businesses.</h1>
+        <p class="sub">
+          I redesign outdated websites so they look better on phones, load faster, and turn more visitors into customers.
+        </p>
+        <div class="btnrow">
+          <a class="btn primary" href="#contact">Get a free preview</a>
+          <a class="btn" href="#pricing">See pricing</a>
+        </div>
+        <div class="pillrow">
+          <span class="pill">Mobile-first</span>
+          <span class="pill">Fast load time</span>
+          <span class="pill">Clean design</span>
+          <span class="pill">Simple updates</span>
+        </div>
+        <span class="badge">Serving: Your town / nearby suburbs</span>
+      </div>
+
+      <div class="card">
+        <h2>What you get</h2>
+        <p class="muted">A refreshed homepage + setup so customers can contact you easily.</p>
+        <ul class="list">
+          <li>Modern layout + updated colors/fonts</li>
+          <li>Clear “Call / Book / Contact” buttons</li>
+          <li>Mobile-friendly spacing & readability</li>
+          <li>Basic SEO + fast loading</li>
+        </ul>
+        <div style="margin-top:16px; border-top:1px solid var(--line); padding-top:14px">
+          <p class="mini"><strong>Typical turnaround:</strong> 3–7 days (depending on content)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="grid3">
+      <div class="card">
+        <h2>Website Refresh</h2>
+        <p class="muted">Update an old site to look modern and professional without rebuilding everything from scratch.</p>
+      </div>
+      <div class="card">
+        <h2>1-Page Site</h2>
+        <p class="muted">Simple, clean one-page site: services, photos, reviews, and a strong call-to-action.</p>
+      </div>
+      <div class="card">
+        <h2>Monthly Updates</h2>
+        <p class="muted">Small monthly edits: new photos, new hours, promotions, menus, and quick fixes.</p>
+      </div>
+    </section>
+
+    <section id="process" class="card" style="margin-top:14px">
+      <h2>How it works</h2>
+      <ol class="list">
+        <li><strong>Free preview:</strong> I make a quick redesign preview
